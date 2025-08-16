@@ -1,0 +1,22 @@
+Long term product: 
+Natural Juice: Weight: 1000g Best before: 01/01/2023
+Product has not been opened and is edible for 6 days after opening
+
+Long term product: 
+Canned soup: Weight: 300g Best before: 01/03/2023
+Product has been opened at 19/12/2022 and is edible for 3 days after opening
+
+Long term product: 
+Canned soup: Weight: 300g Best before: 01/03/2023
+Product has not been opened and is edible for 3 days after opening
+
+Long term product: 
+Milk: Weight: 1000g Best before: 23/12/2022
+Product has not been opened and is edible for 5 days after opening
+
+Long term product: 
+Yogurt: Weight: 200g Best before: 29/12/2022
+Product has been opened at 22/12/2022 and is edible for 3 days after opening
+
+
+
